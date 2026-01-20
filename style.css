@@ -1,0 +1,276 @@
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background Video */
+#bgVideo {
+    position: fixed;
+    top: -30%;
+    left: 0;
+    width: 100%;
+    height: 160%;
+    object-fit: cover;
+    z-index: -2;
+    animation: moveDown 35s ease-in-out infinite;
+}
+
+@keyframes moveDown {
+    to { transform: translateY(30%); }
+}
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 20, 147, 0.7),
+        rgba(138, 43, 226, 0.7)
+    );
+    z-index: -1;   /* Keep overlay BELOW navbar */
+}
+
+
+/* Navbar */
+.navbar {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    z-index: 1000;   /* VERY IMPORTANT */
+}
+
+
+/* Sections */
+.section {
+    padding: 100px 0;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    padding-top: 80px; /* height of navbar */
+}
+
+
+/* Glassmorphism */
+.glass-box {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 16px;
+    height: 100%;
+}
+
+/* Gradient Section */
+.gradient-bg {
+    background: linear-gradient(135deg, #ff4da6, #a64bf4);
+}
+
+/* Buttons */
+.btn-gradient {
+    background: linear-gradient(45deg, #ff4da6, #ff77cd);
+    border: none;
+    color: white;
+}
+
+/* List Glass */
+.glass-list .list-group-item {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.7);
+}
+
+/* Animations */
+.animate-fade {
+    animation: fadeIn 1.5s ease-in;
+}
+
+.animate-slide {
+    animation: slideUp 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* Timeline Container */
+.timeline {
+    position: relative;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Vertical Line */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: linear-gradient(#ff77cd, #a64bf4);
+}
+
+/* Timeline Item */
+.timeline-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Dot */
+.timeline-dot {
+    width: 14px;
+    height: 14px;
+    background: #ff77cd;
+    border-radius: 50%;
+    position: absolute;
+    left: 13px;
+    z-index: 2;
+}
+
+/* Card */
+.timeline-card {
+    margin-left: 60px;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* Goodies Section Layout */
+.goodies-list {
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+}
+
+/* Vertical connector line */
+.goodies-list::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: linear-gradient(#ff77cd, #a64bf4);
+}
+
+/* Individual Goodie Item */
+.goodie-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+/* Icon */
+.goodie-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #ff4da6, #ff77cd);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    z-index: 2;
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+}
+
+/* Card */
+.goodie-card {
+    margin-left: 25px;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 14px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+/* Contact Section */
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Contact Item */
+.contact-item {
+    font-size: 1.1rem;
+}
+
+.contact-item a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+/* FAQ Glass Box */
+.faq-box {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Accordion Styling */
+.accordion-item {
+    background: transparent;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.accordion-button {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-weight: 500;
+    border-radius: 12px;
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(135deg, #ff4da6, #a64bf4);
+    color: #fff;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-body {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border-radius: 0 0 12px 12px;
+}
